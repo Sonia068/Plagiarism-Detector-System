@@ -1,0 +1,15 @@
+Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed.
+This technology has revolutionized how we build intelligent systems today.
+Deep learning is a subfield of machine learning that uses neural networks with many layers to analyze data.
+The human brain inspired the structure and function of these neural networks.
+ML algorithms process large amounts of data to identify patterns and make predictions.
+Supervised learning is a type of machine learning where the model is trained on labeled data.
+In unsupervised approaches, models are trained without any labeled responses in the dataset.
+Reinforcement learning is a type of machine learning where an agent learns by interacting with an environment.
+NLP helps machines understand and process human language effectively.
+Computer vision allows machines to see and interpret images just like humans do.
+Data preprocessing is an important step in machine learning that involves cleaning and transforming raw data.
+Feature selection and transformation help improve the overall performance of predictive models.
+When a model memorizes training data too precisely, overfitting becomes a serious problem.
+Cross-validation is a technique used to evaluate machine learning models by training on different subsets of data.
+Regularization techniques help prevent overfitting by adding a penalty to the model complexity.
